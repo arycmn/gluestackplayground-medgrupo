@@ -19,7 +19,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.arycmn.gluestackplaygroundmedgrupo"
     },
     "web": {
       "output": "static",
@@ -42,7 +43,15 @@
     ],
     "experiments": {
       "typedRoutes": true,
-      "reactCompiler": true
-    }
+      "reactCompiler": true,
+      "baseUrl": "/templarios-gluestack"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ff730ae0-fdea-4d74-bbe2-7476bb4b952f"
+      }
+    },
+    "owner": "arycmn"
   }
 }
